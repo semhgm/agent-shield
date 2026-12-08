@@ -1,0 +1,7 @@
+tools:
+  read_file:
+    allow_paths: ["/tmp/", "./data/"]
+  send_email:
+    allow_domains: ["sirket.com"]
+  delete_file:
+    deny: true
